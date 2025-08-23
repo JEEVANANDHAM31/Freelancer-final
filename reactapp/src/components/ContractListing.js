@@ -42,7 +42,7 @@ const ContractListing = () => {
     return (
       <div className="contracts-container">
         <div className="error-message" data-testid="contract-listing-error">
-          {error}
+          {typeof error === 'object' ? error.message : error}
         </div>
       </div>
     );

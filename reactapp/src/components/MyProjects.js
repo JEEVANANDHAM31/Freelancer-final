@@ -50,7 +50,7 @@ const MyProjects = () => {
     return (
       <div className="my-projects">
         <div className="error" style={{ background: '#fee', color: '#c33', padding: '40px', textAlign: 'center', borderRadius: '12px', border: '1px solid #fcc', maxWidth: '500px', margin: '0 auto' }}>
-          {error}
+          {typeof error === 'object' ? error.message : error}
         </div>
       </div>
     );

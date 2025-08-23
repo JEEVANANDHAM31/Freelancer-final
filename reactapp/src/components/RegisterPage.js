@@ -100,7 +100,7 @@ const RegisterPage = () => {
             <option value="ADMIN">Admin</option>
           </select>
         </div>
-        {error && <div className="error">{error}</div>}
+  {error && <div className="error">{typeof error === 'object' ? error.message : error}</div>}
         <button type="submit" disabled={loading} data-testid="register-submit">
           {loading ? 'Registering...' : 'Register'}
         </button>
